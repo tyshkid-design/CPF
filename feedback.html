@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Feedback and Complaints | Community Peace Foundation</title>
+  <meta name="description" content="Share feedback, a suggestion, a compliment or a complaint with Community Peace Foundation.">
+  <meta name="theme-color" content="#4c1d95">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%234c1d95'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23f5b82e'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.className += ' js';</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Excellence For Greater Efficiencies.</span>
+      <span><a href="tel:+254722904936">+254 722 904 936</a> &nbsp;|&nbsp; <a href="mailto:info@communitypeacefoundation.org">info@communitypeacefoundation.org</a></span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Community Peace Foundation, home page">
+        <span class="brand-mark" aria-hidden="true">CPF</span>
+        <span class="brand-text"><strong>Community Peace Foundation</strong><small>Excellence For Greater Efficiencies.</small></span>
+      </a>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="programmes.html">Programmes</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="partners.html">Partners</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li class="nav-cta"><a class="btn btn-gold" href="get-involved.html">Get Involved</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" type="button" data-search-open aria-label="Search the site">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        </button>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+          <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span>Feedback and Complaints</nav>
+        <h1>Feedback and complaints</h1>
+        <p>Your voice helps us serve better. Tell us what is working and what is not.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid grid-2" style="align-items:start">
+
+        <div class="reveal">
+          <span class="eyebrow">How it works</span>
+          <h2>Share your feedback</h2>
+          <p>CPF promises its supporters, partners, staff and communities transparency, accountability and respect. You can send us feedback, a suggestion, a compliment or a complaint at any time.</p>
+          <ul class="check-list">
+            <li>Your message is sent to CPF's official email address.</li>
+            <li>You may leave out your name and contact details if you prefer to remain anonymous, though we will then be unable to reply.</li>
+            <li>Please do not include sensitive personal information such as ID numbers or health details.</li>
+          </ul>
+          <div class="notice" style="margin-top:1.5rem">
+            <strong>Escalation:</strong> the steps for escalating an unresolved complaint will be confirmed and added here by CPF. Until then, you may also contact us directly on <a href="tel:+254722904936">+254 722 904 936</a>. Read how we handle personal data in our <a href="privacy.html">privacy notice</a>.
+          </div>
+        </div>
+
+        <div class="form-box reveal">
+          <h2>Feedback form</h2>
+          <!-- This form opens the visitor's email app (see script.js). It does not store any data on this site. -->
+          <form class="form" data-mailto="communitypeacefoundation@gmail.com" data-subject="Feedback or complaint - CPF website" novalidate>
+            <div class="field">
+              <label for="f-type">Type of message <span class="req" aria-hidden="true">*</span></label>
+              <select id="f-type" name="type" data-label="Type" required>
+                <option value="">Select one</option>
+                <option>Feedback</option>
+                <option>Suggestion</option>
+                <option>Compliment</option>
+                <option>Complaint</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-name">Name (optional)</label>
+              <input id="f-name" name="name" data-label="Name" type="text" autocomplete="name">
+            </div>
+            <div class="field">
+              <label for="f-contact">Email or phone for a reply (optional)</label>
+              <input id="f-contact" name="contact" data-label="Contact" type="text" autocomplete="email">
+            </div>
+            <div class="field">
+              <label for="f-msg">Your message <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="f-msg" name="message" data-label="Message" required></textarea>
+            </div>
+            <label class="checkbox">
+              <input type="checkbox" name="consent" value="Yes" data-label="Understands privacy notice" required>
+              <span>I have read the <a href="privacy.html">privacy notice</a> and agree that CPF may use this message to review and respond to my feedback.</span>
+            </label>
+            <button class="btn btn-primary" type="submit">Send by email</button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Community Peace Foundation, home page">
+            <span class="brand-mark" aria-hidden="true">CPF</span>
+            <span class="brand-text"><strong>Community Peace Foundation</strong><small>Excellence For Greater Efficiencies.</small></span>
+          </a>
+          <p>A Muslim women-led national NGO registered in Kenya under the NGO Act 1990.</p>
+        </div>
+        <div>
+          <h3>Explore</h3>
+          <ul class="footer-list">
+            <li><a href="about.html">About CPF</a></li>
+            <li><a href="programmes.html">Programmes</a></li>
+            <li><a href="projects.html">Projects and Impact</a></li>
+            <li><a href="resources.html">Resource Centre</a></li>
+            <li><a href="news.html">News and Events</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Engage</h3>
+          <ul class="footer-list">
+            <li><a href="partners.html">Partners and Networks</a></li>
+            <li><a href="get-involved.html">Get Involved</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="feedback.html">Feedback and Complaints</a></li>
+            <li><a href="privacy.html">Privacy and Cookies</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <ul class="footer-list">
+            <li>Al-Muntada Building, South C Makkah Estate, Nairobi</li>
+            <li>P.O. Box 7206-00300, Nairobi</li>
+            <li><a href="tel:+254722904936">+254 722 904 936</a> / <a href="tel:+254713066565">+254 713 066 565</a></li>
+            <li><a href="mailto:info@communitypeacefoundation.org">info@communitypeacefoundation.org</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Community Peace Foundation. All rights reserved.</span>
+        <ul>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="feedback.html">Feedback</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
